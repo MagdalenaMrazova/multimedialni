@@ -27,20 +27,13 @@ Oficiální vyšetřování Warrenovy komise v roce 1964 došlo k závěru, že 
 Navzdory odtajnění milionů stran dokumentů v rámci zákona JFK Records Act z roku 1992 nebyl nikdy nalezen žádný přímý důkaz, který by potvrzoval zapojení CIA, FBI nebo jiných vládních složek do plánování atentátu [3]. Teorie o zapojení tajných služeb často pracují s reálným faktem, že Kennedy měl po neúspěšné invazi v Zátoce sviní napjaté vztahy s vedením CIA, což teoretici interpretují jako motiv k vraždě, aniž by pro to měli faktické podklady. Oswaldovy kontakty s agenty (např. v Mexiku) jsou historicky doloženy, ale neexistuje důkaz, že by byl agentem CIA; spíše byl předmětem rutinního sledování jakožto navrátilec ze Sovětského svazu [4].
 
 ## Šíření v ČR/SR
-- StřípkyZeSvěta.cz — článek — Text Paula Craiga Robertse obviňující tajné služby z vraždy JFK i jeho bratra Roberta — [stripkyzesveta.cz](http://www.stripkyzesveta.cz/cz/media/1537/paul-craig-roberts-kdo-a-proc-zabil-jfk-i-bobbyho)
-- Nová republika — článek — Přetisk textu o spiknutí tajných služeb a „deep state“ v souvislosti s atentátem — [novarepublika.cz](http://www.novarepublika.cz/2016/02/paul-craig-roberts-kdo-proc-zabil-johna.html)
-- Rukojmí — rozhovor — Rozhovor s Cynthií McKinney o zapojení mocenských struktur do vraždy Kennedyho — [rukojmi.cz](http://www.rukojmi.cz/clanky/3377-rozhovor-s-americkou-kongresmankou-cynthii-mckinney-kdo-zabil-kennedyho)
-
-## Debunking v ČR/SR
-- Wikipedie — přehled — konspiracní teorie o atentátu na JFK — [cs.wikipedia.org](https://cs.wikipedia.org/wiki/Atent%C3%A1t_na_Johna_F._Kennedyho)
+-- Velké kosnpirační teorie - https://internetweek.cz/konspirace/velke-konspiracni-teorie-atentat-na-j-f-kennedyho
+-Odtajněné dokumenty můžou říct více o atentátu na Kennedyho https://ct24.ceskatelevize.cz/clanek/svet/de-facto-odtajnene-dokumenty-muzou-rict-vice-o-atentatu-na-kennedyho-359485
+Tajné zprávy CIA ukazují, že J. F. Kenney byl zabit 10 dní poté, co si vyžádal spisy  o UFO - https://www.ac24.cz/zpravy-ze-sveta/tajne-spisy-cia-ukazuji-ze-jfk-byl-zabit-10-dni-pote-co-si-vyzadal-spisy-o-ufo/
 
 ## Zdroje
-- [1] National Archives: Warren Commission Report — https://www.archives.gov/research/jfk/warren-commission-report
+- [1] Chapter 6 - https://www.archives.gov/research/jfk/warren-commission-report/chapter-6.html
 - [2] Britannica: Assassination of John F. Kennedy — https://www.britannica.com/event/assassination-of-John-F-Kennedy
-- [3] History.com: Why the Public Stopped Believing the Government About JFK’s Murder — https://www.history.com/news/why-the-public-stopped-believing-the-government-about-jfks-murder
-- [4] BBC News: JFK assassination: The conspiracy theories explained — https://www.bbc.com/news/world-us-canada-41759503
+- [3] JFK Assassination records - [https://www.archives.gov/research/jfk/release-2025]
+- JFK decflassified documents - (https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/jfk/jfk00189.pdf)
 
-## Domácí zdroje
-Server [StřípkyZeSvěta.cz](/stripkyzesvetacz) a [Nová republika](/nova-republika): Paul Craig Roberts: Kdo a proč zabil Johna F. Kennedyho i Bobbyho http://www.novarepublika.cz/2016/02/paul-craig-roberts-kdo-proc-zabil-johna.html a http://www.stripkyzesveta.cz/cz/media/1537/paul-craig-roberts-kdo-a-proc-zabil-jfk-i-bobbyho
-
-Server [Rukojmí](/rukojmi): Rozhovor s americkou kongresmankou Cynthií McKinney: Kdo zabil Kennedyho? http://www.rukojmi.cz/clanky/3377-rozhovor-s-americkou-kongresmankou-cynthii-mckinney-kdo-zabil-kennedyho
